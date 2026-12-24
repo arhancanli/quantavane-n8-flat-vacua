@@ -1,0 +1,337 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}\providecommand{\texorpdfstring}[2]{#1}\allowdisplaybreaks
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}\newtheorem*{question}{Question}
+\newcommand{\Str}{\operatorname{Str}}\newcommand{\tr}{\operatorname{tr}}\newcommand{\Rl}{\operatorname{Re}}\newcommand{\Imm}{\operatorname{Im}}
+\newcommand{\La}{\Lambda}\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}\newcommand{\E}{\mathbb E}
+\newcommand{\M}{\mathcal M}\newcommand{\bA}{\bar A}\newcommand{\eps}{\varepsilon}
+\newcommand{\SO}{\mathrm{SO}}\newcommand{\SU}{\mathrm{SU}}\newcommand{\U}{\mathrm{U}}\newcommand{\USp}{\mathrm{USp}}\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\so}{\mathfrak{so}}\newcommand{\ch}{\operatorname{ch}}\newcommand{\sh}{\operatorname{sh}}
+\newcommand{\vend}{\varphi_*}
+\emergencystretch=1.5em
+\title{Flat vacua of maximal supergravity with two $\SO(3,1)$ factors:\\moduli, tachyons and the one-loop vacuum energy}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 24 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study classical Minkowski vacua of gauged maximal supergravity in four dimensions, starting from points with an $\SO(3)\times\SO(3)$ symmetry under which the gravitini form two copies of $(\mathbf2,\mathbf2)$. The symmetric vacua without tachyon are the Cremmer--Scherk--Schwarz vacuum with four equal masses, those of the $\SO(6,2)$ theory with $c=1$, and one curve of theories with gauge algebra $[\so(3,1)\oplus\so(3,1)]\ltimes\R^{16}$ and two mass parameters, whose ratio lies between $1/3$ and $3$. The curve contains the vacuum found by Dall'Agata and Inverso and studied by Catino, Dall'Agata, Inverso and Zwirner, where the two parameters are equal. None of the vacua on the curve is a local minimum of the potential, which has a cubic term along nine moduli. The flat vacua in this nine-dimensional space form, up to the symmetry, one line. On it there are tachyons near the symmetric point; if the two mass parameters differ, the tachyons end at a finite distance. Beyond the end the vacua are local minima of the potential, not strict ones, with all supersymmetry broken and an unbroken $\U(1)^2$. The one-loop vacuum energy is negative there (computer-assisted, two programs), although for some of these vacua the supertrace of $\exp(-t\M^2)$, whose positivity gives the sign in other cases, takes both signs. We also show that one operator built from the fermion shifts generates, with the squared mass operator, the $\SU(2)$ of a massive particle on all $2^8$ states, and that the one-loop vacuum energy is not positive if the squared mass operator is a sum of squares of generators of a group that acts on the gravitini by a self-conjugate representation. The paper has not been peer reviewed.
+\end{abstract}
+
+\section{Results}
+\subsection{The question}
+Some gaugings of maximal supergravity in four dimensions have classical vacua with zero cosmological constant and with all supersymmetry broken \cite{CSS,DI,CDIZ}. At such a vacuum the one-loop vacuum energy is
+\begin{equation}\label{V1}V_1=\tfrac1{64\pi^2}\Str\M^4\log\M^2,\qquad\Str f(\M^2)=\sum_{\text{states}}(-1)^{2J}(2J+1)f(m^2),\end{equation}
+and it does not depend on a scale, because $\Str\M^2=\Str\M^4=0$ \cite{DZ}. It was negative in all examples, and Dall'Agata and Zwirner \cite[Section 5]{DZ} asked for a general proof. In \cite{QV} the sign is proved for vacua without tachyon at which a torus of rank at least three in $\SU(8)$ leaves the fermion shifts invariant. Here we find all flat vacua without tachyon in one symmetry sector, and a family of vacua where the largest such torus has rank two. For some of them the argument used so far for the sign fails, while the sign stays the same.
+
+\emph{Conventions.} A gauging is an embedding tensor $\Theta\ne0$ in the $\mathbf{912}$ of $E_{7(7)}$ that satisfies the quadratic constraint. A \emph{flat vacuum} is a point with $V=0$ and $dV=0$. A tachyon is a scalar with negative squared mass; at a flat vacuum this is a negative eigenvalue of the matrix of second derivatives of $V$. States and masses are counted as in \cite{QV}: every goldstino has the mass of its gravitino and every Goldstone boson the mass of its vector. Then the states of helicity $2-\frac n2$ form $\La^n(\C^8)$, $\M^2$ acts on $\La=\La(\C^8)$, and $\Str f=\sum_n(-1)^n\tr_{\La^n}f(\M^2)$. $C_2(K)=j(j+1)$ is the Casimir operator of an $\SU(2)$ called $K$, and $K_a$ are its generators.
+
+\subsection{The theorems}
+Let $\so(3,1)=\mathfrak{sl}(2,\C)$ have the basis $J_a$, $iJ_a$ with $[J_a,J_b]=\eps_{abc}J_c$, and let $\langle\cdot,\cdot\rangle$ be the complex bilinear form with $\langle J_a,J_b\rangle=\delta_{ab}$. Multiplication by a complex number commutes with the adjoint action. So a gauging can have generators $ge^{i\theta}t$ with a coupling $g$ and an angle $\theta$, where $t$ runs through $\so(3,1)$.
+
+\begin{theorem}[theories]\label{G} Let $0<\theta_1,\theta_2<\frac\pi2$, $g_1,g_2>0$ and $g_1^2\sin2\theta_1=g_2^2\sin2\theta_2$. Section~\ref{theories} defines a gauging of maximal supergravity with gauge algebra $[\so(3,1)\oplus\so(3,1)]\ltimes\R^{16}$, in which the generators of the two factors are $g_je^{i\theta_j}t$. It has a flat vacuum that is invariant under a maximal compact subgroup of $\SO(3,1)\times\SO(3,1)$ if and only if
+\begin{equation}\label{angles}\frac1{\sin^22\theta_1}+\frac1{\sin^22\theta_2}=4 .\end{equation}
+There $\M^2=c_1C_2(K)+c_2C_2(K')$ on all $2^8$ states, with $c_1:c_2=\sin^{-2}2\theta_1:\sin^{-2}2\theta_2$, where $K\times K'=\SU(2)\times\SU(2)$ acts on $\C^8$ as $(\mathbf2,\mathbf1)^2\oplus(\mathbf1,\mathbf2)^2$. So $\frac13\le c_1/c_2\le3$, all gravitini are massive, there is no tachyon, and $V_1<0$. The unbroken gauge algebra is $\so(3)\oplus\so(3)$.\end{theorem}
+
+\begin{theorem}[the symmetric sector]\label{C} Let $H=\SO(3)\times\SO(3)$ be embedded in $\SU(8)$, up to a finite group, by $\mathbf8=(\mathbf2,\mathbf2)\oplus(\mathbf2,\mathbf2)$. A flat vacuum of a gauged maximal supergravity that is invariant under this group and has no tachyon is, up to $E_{7(7)}$ and a common factor, one of the following, and all of these are flat vacua without tachyon:\\
+(i) the Cremmer--Scherk--Schwarz vacuum with four equal masses;\\
+(ii) the $\SO(6)\times\SO(2)$ symmetric vacua of the $\SO(6,2)$ theory with $c=1$, a line of moduli;\\
+(iii) the vacua of Theorem~\ref{G}.\end{theorem}
+
+At a vacuum of Theorem~\ref{G} eleven physical scalars are massless: the two scalars of $\SL(2)/\SO(2)$, along which $V$ stays zero, and nine in the $(\mathbf3,\mathbf3)$ of $\SO(3)\times\SO(3)$. The nine are a real $3\times3$ matrix $x$, which stands for the boost that mixes the compact directions of the two factors (Section~\ref{moduli}). With the symmetry $x$ can be made diagonal.
+
+\begin{theorem}[moduli]\label{T} Consider a vacuum of Theorem~\ref{G}, and put $X_a=\cosh2x_a$, $S_a=\sinh2x_a$ for $x=\mathrm{diag}(x_1,x_2,x_3)$.
+
+(a) With all other scalars fixed, up to a positive factor
+\begin{equation}\label{closed}V=(c_1+c_2)(X_1X_2X_3-X_1-X_2-X_3+2)-2\sqrt{c_1c_2}\,S_1S_2S_3=-16\sqrt{c_1c_2}\,\det x+O(|x|^4).\end{equation}
+So none of the vacua of Theorem~\ref{G} is a local minimum of $V$. The point $x$ is a flat vacuum if and only if the rank of $x$ is at most one.
+
+(b) For $x=\mathrm{diag}(\varphi,0,0)$, $\varphi\ne0$, the unbroken gauge algebra is $\mathfrak u(1)^2$ with generators $T_1,T_2$, and on all $2^8$ states
+\begin{equation}\label{mass}\M^2=c_1C_2(K)+c_2C_2(K')+\sinh^2\!\varphi\,(c_1T_1^2+c_2T_2^2)+2\sqrt{c_1c_2}\,\sinh\varphi\cosh\varphi\,T_1T_2 .\end{equation}
+Here $\C^8=(\mathbf2,\mathbf1;\mathbf2,\mathbf1)\oplus(\mathbf1,\mathbf2;\mathbf1,\mathbf2)$ under $K\times K'\times R\times L$, all four $\SU(2)$, and $T_1=K_1+L_1$, $T_2=K'_1+R_1$. The sign of $\varphi$ has a meaning only together with the signs of $T_1$ and $T_2$.
+
+(c) There are tachyons if and only if $0<|\tanh\varphi|<2\sqrt{c_1c_2}/(c_1+c_2)$, namely two with $m^2=(c_1+c_2)\sinh^2\!\varphi-2\sqrt{c_1c_2}\,|\sinh\varphi|\cosh\varphi$. For $c_1=c_2$ this is every $\varphi\neq0$, as found in \cite[Section 5]{CDIZ}.
+
+(d) If $c_1\neq c_2$ and $|\tanh\varphi|>2\sqrt{c_1c_2}/(c_1+c_2)$, then all supersymmetry is broken, three physical scalars are massless, all other physical scalars have positive squared mass, and $V\ge0$ in a neighbourhood of the vacuum. The largest torus in $\SU(8)$ that leaves the shifts invariant has rank two.\end{theorem}
+
+For $c_1\ne c_2$ we write $\vend>0$ for the end of the tachyons, $\tanh\vend=2\sqrt{c_1c_2}/(c_1+c_2)$, that is
+\begin{equation}\label{end}e^{-\vend}=d:=\frac{|\sqrt{c_1}-\sqrt{c_2}|}{\sqrt{c_1}+\sqrt{c_2}} .\end{equation}
+
+\begin{theorem}[computer-assisted]\label{V} Let $c_1\ne c_2$ and $|\varphi|\ge\vend$ in Theorem~\ref{T}. Then $V_1<0$. But for $|\varphi|=\vend$, and for $|\varphi|$ just above $\vend$, $\Str e^{-t\M^2}$ is negative for some $t>0$ and positive for others. So at these vacua the sign of $V_1$ does not follow from a sign of $\Str e^{-t\M^2}$.\end{theorem}
+
+Parts of Theorem~\ref{V} are proved by hand (Proposition~\ref{E}): $c_1/c_2$ near $1$, and $|\varphi|$ large. Two statements about general flat vacua, Theorems~\ref{L} and~\ref{K}, are in Section~\ref{general}. Theorem~\ref{V} leads to the following form of the question of \cite{DZ}.
+
+\begin{question} Consider a gauged maximal supergravity with an action, at a flat vacuum at which all supersymmetry is broken and no scalar has negative squared mass. Is $V_1<0$?\end{question}
+The answer is yes for tori of rank three or four \cite{QV}, under the hypothesis of Theorem~\ref{K} unless zero is a weight there, and for the vacua of Theorem~\ref{V}. ``All'' is needed: if one supersymmetry is left, $V_1=0$. We know no vacuum of this kind with $V_1=0$. The supertraces alone do not decide the question: \cite[Section 8]{QV} has a list of masses with $\Str\M^2=\Str\M^4=\Str\M^6=0$, without tachyon and with $V_1>0$, for which no gauging is known. By Theorem~\ref{V} a general proof cannot rest on the sign of $\Str e^{-t\M^2}$ at each $t$.
+
+\subsection{What was known}
+The vacuum with $c_1=c_2$ and its theory were found by Dall'Agata and Inverso \cite[Section 4]{DI2}, as a contraction of the $\SO(4,4)$ theory with $c=\sqrt2-1=\tan\frac\pi8$. Its scalar masses, without tachyon, are also in the paper of Borghese, Guarino and Roest \cite[Section IV]{BGR}. The full spectrum, the negative one-loop energy at this vacuum, its line of moduli with the masses and the tachyons on it, and the limit of this line, a Cremmer--Scherk--Schwarz vacuum with $N=4$, are due to Catino, Dall'Agata, Inverso and Zwirner \cite[Section 5]{CDIZ}. A proof of the sign at this vacuum is in \cite[Section 8]{QV}. For $c_1=c_2$ equation \eqref{mass} is their (5.14), (5.15), with their $\varphi$ equal to $e^\varphi$ here and their charges equal to $T_1\pm T_2$. They call the symmetric vacuum marginally stable. Since they found tachyons at flat vacua arbitrarily close to it, it is not a local minimum; \eqref{closed} gives the term of third order that is behind this.
+
+The angle of a single $\SO(3,1)$ appears in \cite[table on p.~25]{DFMR} and, in seven dimensions, in \cite{DFM}. Gaugings of $\SO(3,1)\times\SO(3,1)$ in $N=4$ supergravity with other angles are in \cite{RWPT}. The ratio of the two couplings as a deformation of a fixed gauge connection is discussed in \cite[Section 5.3]{DIM}, also for the algebra $[\so(3,1)\oplus\so(3,1)]\ltimes\R^{16}$; these gauge groups lie in $\SL(8,\R)$, which means $\theta_j\in\{0,\frac\pi2\}$ in the notation of Theorem~\ref{G}, values that are excluded there. That gaugings of $N=4$ supergravity with one $\SL(2)$ angle have critical points only with $V=0$ is well known, see \cite{AMNR}. Flat vacua with a free ratio of two masses in $N=4$ models, with gauge group $E_3\times E_3$, are in \cite[Section 5.1]{DKPZ}. Flat vacua of $N=1$ models with the algebra $\so(3,1)^2$ and further fluxes, some of them stable, are in \cite{CGM}. Kodama and Nozawa \cite{KN} classified vacua of gaugings of $\SL(8,\R)$ type; the flat ones there are in general unstable, and among those we did not find one with the algebra $\so(3,1)^2$. Infinite families of gaugings with flat vacua from limits of the $\SO^*(8)$ theory are in \cite{CDIZ}, see \cite[Section 4]{IT}; their masses are given by charges under $\U(1)^4$. Their origin in ten dimensions is discussed in \cite{MS}. For $N=4$ unbroken supersymmetry Trott \cite{Tr} described all flat vacua from scattering amplitudes.
+
+That a flat vacuum with all supersymmetry broken is a local minimum of $V$ is nothing unusual in Cremmer--Scherk--Schwarz theories, whose potential is never negative, because it comes from the kinetic term of the scalars on the circle.
+
+For M-theory on flat manifolds the sign of the one-loop energy is a theorem of Aparici, Basile, Valeixo Bento and Montero \cite{ABVM}. They use that the graded trace of a group element over the maximal multiplet is a square \cite[(5.19)]{ABVM}; Theorem~\ref{K} rests on the same positivity. Examples of this kind are in \cite{DZ2,Zw}. The question of a general reason for the sign is repeated in the conclusions of \cite{CDIZ}, and \cite[Section 1]{Zrev} reports the negative sign for all cases studied so far. For charges in a Euclidean space the sign follows from a theorem of Micchelli \cite{Mic}, see \cite{QV}. The invariant tensors, the potential and the constraints in the sector of Theorem~\ref{C} are taken from \cite{dS}, a paper on de Sitter vacua.
+
+We have not found the vacua with $c_1\ne c_2$, the condition \eqref{angles}, the list of Theorem~\ref{C} or the end of the tachyons in the literature. The search covered the papers quoted here, the titles of all papers that cite \cite{DI2,BGR,CDIZ,DZ}, the titles since 2025 of the papers that cite \cite{DI,MS,IT,Zrev,Tr}, the lists of high energy theory of November and December 2026 by key words, and public code repositories. It is not complete: HAL and OSF were not searched, and Zenodo only by the titles at DataCite; the theses of S.~De Angelis (Padova, 2018) and R.~Costantini (Padova, 2024) were not accessible to us, and those of G.~Inverso (2012), S.~Bielleman (2014) and D.~Partipilo (2022) on vacua of maximal supergravity we have not read.
+
+\subsection{What is not shown}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item All statements on the energy are for one loop and for the fields of the four-dimensional theory. $V_1$ is defined only where there is no tachyon, so not for $0<|\varphi|<\vend$.
+\item The vacua of Theorem~\ref{T}(d) are local minima, but not strict ones: three moduli stay. One of them, the dilaton of $\SL(2)/\SO(2)$, rescales all masses, and $V_1<0$ is proportional to the fourth power of this scale. So these vacua do not survive at one loop. At $|\varphi|=\vend$ itself the vacuum is not a local minimum.
+\item Theorem~\ref{C} is about one embedding of one group. The vacua of Theorem~\ref{T} with $\varphi\ne0$ have less symmetry and are not in its list. A list of all flat vacua of the theories of Theorem~\ref{G} is not given.
+\item Theorem~\ref{K} is sufficient for the sign and not necessary. We do not know a reason for the sign in Theorem~\ref{V} that does not use the explicit masses, and a proof by hand for all $c_1/c_2$ is missing.
+\item An origin of the theories with $c_1\ne c_2$ in higher dimensions is not discussed.
+\end{itemize}
+
+\section{The theories}\label{theories}
+\subsection{Frame and potential}
+Under $\SL(2)\times\SO(6,6)$ the $\mathbf{912}$ of $E_{7(7)}$ contains the $(\mathbf2,\mathbf{220})$, the $\mathbf{56}$ is $(\mathbf2,\mathbf{12})\oplus(\mathbf1,\mathbf{32})$ and the $\mathbf{133}$ is $(\mathbf3,\mathbf1)\oplus(\mathbf1,\mathbf{66})\oplus(\mathbf2,\mathbf{32}')$. We consider embedding tensors with a single component $f_{MNP}=f_{+MNP}$, a three-form on $\R^{6,6}$ with one weight of $\SL(2)$. By \cite{SW,DGR} the quadratic constraint consists of the Jacobi identity for the structure constants $f_{MN}{}^P$ and of the following equation; the other conditions there are empty for one weight:
+\begin{equation}\label{ff}f_{MNP}f^{MNP}=0 .\end{equation}
+In an orthonormal frame at a point of the scalar manifold let $A,B,C$ run over the six positive and $i,j,k$ over the six negative directions. The potential of \cite{SW} for one weight of $\SL(2)$ is, up to a positive constant,
+\begin{equation}\label{pot}V=e^\sigma\Bigl(3\sum f_{Aij}^2-\sum f_{ijk}^2\Bigr)=e^\sigma\Bigl(3\sum f_{ABi}^2-\sum f_{ABC}^2\Bigr),\end{equation}
+where $\sigma$ is the dilaton and the sums run over all values of the indices; the second form follows from \eqref{ff}. A boost with parameters $\La_{Bj}$ changes the first form by $12\,e^\sigma\sum\La_{Bj}f_{ABk}f_{Ajk}$. The derivatives along $\SL(2)$ vanish if and only if $V=0$. The other $32$ non-compact directions lie in the $(\mathbf2,\mathbf{32}')$. They are odd under the element $-1$ of $\mathrm{Spin}(6,6)$, which leaves $f$ invariant, so the derivatives of $V$ along them vanish. Hence the point is a flat vacuum if and only if
+\begin{equation}\label{crit}V=0\qquad\text{and}\qquad\sum_{A,k}f_{ABk}f_{Ajk}=0\ \text{ for all }B,j .\end{equation}
+
+\subsection{The gaugings}
+Let $\R^{6,6}$ be the sum of two copies of $\so(3,1)$ with the metrics $\eta_1=-\Imm\langle\cdot,\cdot\rangle$ and $\eta_2=+\Imm\langle\cdot,\cdot\rangle$. To $t$ in the copy $j$ we assign $X_t=g_je^{i\theta_j}t$ and put $f(s,t,u)=\eta_j([X_s,t],u)$. This is totally antisymmetric and satisfies the Jacobi identity. With $\tr_{\C}(\mathrm{ad}J_a\,\mathrm{ad}J_b)=-2\delta_{ab}$ one finds
+\begin{equation}\label{ffval}f_{MNP}f^{MNP}=24\,(g_1^2\sin2\theta_1-g_2^2\sin2\theta_2),\end{equation}
+so \eqref{ff} is the condition in Theorem~\ref{G}.
+
+\emph{Gauge algebra.} The vectors in one half of $(\mathbf2,\mathbf{12})$ gauge the $X_t$, the other half has no generators. The vectors in the $\mathbf{32}$ have generators $F\psi$ in the part $\mathbf{32}'$ of one $\SL(2)$ weight, where $F=\frac16f_{MNP}\Gamma^{MNP}$ maps $\mathbf{32}$ to $\mathbf{32}'$. The commutator of two of them would be the nilpotent element of $\SL(2)$ of twice the weight. It is not among the generators, so it is zero. The rank of $F$ is $16$: by the Jacobi identity the terms with four gamma matrices in $F^2$ cancel, those with two cancel by symmetry, $F^2$ is a multiple of $f_{MNP}f^{MNP}=0$, and the two chiral blocks of $F$ are transposes of each other up to invertible factors, so the rank is at most $16$. On the other hand $\mathrm{Spin}(3,3)=\SL(4)$, the $\mathbf{32}$ is $(\mathbf4,\mathbf4)\oplus(\bar{\mathbf4},\bar{\mathbf4})$ under the two factors, and the part of $F$ from the first copy contains a map $(\mathbf4,\mathbf4)\to(\bar{\mathbf4},\mathbf4)$, the anti-self-dual part of $f$ on this copy. As an $\so(3,1)$ invariant symmetric $4\times4$ matrix it is a multiple of the Minkowski metric, and the multiple is not zero because $\theta_1$ is neither $0$ nor $\frac\pi2$. So the rank is at least $16$. The $16$ generators form the representation $\R^{3,1}\otimes\R^{3,1}$, and the gauge algebra is $[\so(3,1)\oplus\so(3,1)]\ltimes\R^{16}$ of dimension $28$.
+
+\emph{An invariant.} In terms of $x=X_t$ the metric $\eta_1$ is
+\begin{equation}\label{metric}-\Imm\langle t,t'\rangle=g_1^{-2}\bigl(\sin2\theta_1\Rl\langle x,x'\rangle-\cos2\theta_1\Imm\langle x,x'\rangle\bigr),\end{equation}
+and $\eta_2$ is minus the same expression with $g_2,\theta_2$. An equivalence of two theories maps semisimple parts of the gauge algebras to each other, after a gauge transformation. The commutant of $\so(3,1)^2$ in $\mathfrak e_{7(7)}$ is $\mathfrak{sl}(2)$, whose commutant is $\so(6,6)$, so the metrics on the two factors are mapped to each other up to scale. Automorphisms of $\so(3,1)$ change at most the sign of $\Imm\langle\cdot,\cdot\rangle$. So the pair $\{\sin^22\theta_1,\sin^22\theta_2\}$ is an invariant of the theory.
+
+\subsection{Symmetric flat vacua in this frame}\label{slice}
+\begin{lemma}\label{two} Let $H=\SO(3)\times\SO(3)$, let the $j$-th factor rotate a triplet $e^j_a$ of positive and a triplet $h^j_a$ of negative directions of an orthonormal frame, and let $f\ne0$ be $H$ invariant and satisfy the constraints. The point is a flat vacuum if and only if for one block, in the order $(eee,eeh,ehh,hhh)$ and as multiples of $\eps_{abc}$, the components of $f$ are $(C_1,0,-C_1,2t_1)$ and for the other $(2t_2,-C_2,0,C_2)$, with $C_1,C_2\ne0$ and
+\begin{equation}\label{tC}4t_1^2=3C_1^2-C_2^2,\qquad4t_2^2=3C_2^2-C_1^2 .\end{equation}\end{lemma}
+\begin{proof} The components of one block are $(p_0,p_1,p_2,p_3)\,\eps_{abc}$. By \eqref{crit} $p_1p_2=0$ in each block. The Jacobi identity in one block is $p_1^2+p_1p_3=p_2^2+p_0p_2$. So a block is of type (A) $p_1=0$, $p_0=-p_2\ne0$, or (B) $p_2=0$, $p_3=-p_1\ne0$, or (O) $p_1=p_2=0$. The two forms of $V/6e^\sigma$ in \eqref{pot} are $\sum(3p_2^2-p_3^2)$ and $\sum(3p_1^2-p_0^2)$, summed over the blocks. Each block contributes to the first $3p_0^2-p_3^2$ in case (A), $-p_1^2$ in (B), $-p_3^2$ in (O), and to the second $-p_0^2$ in (A), $3p_1^2-p_0^2$ in (B), $-p_0^2$ in (O). Both sums vanish. If no block is of type (A), the first sum shows that no block is of type (B) and that all $p_3=0$; then the second sum shows $f=0$. If no block is of type (B), the second sum gives $p_0=0$ in both blocks, so there is no block of type (A). So there is one of each type, and the two sums are \eqref{tC}.\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{G}, the vacua] By \eqref{tC} we can scale $f$ such that $C_1^2+C_2^2=4$. Then
+\begin{equation}\label{norm}C_j^2=1+t_j^2,\qquad t_1^2+t_2^2=2 .\end{equation}
+In the first block $J_a=e_a/C_1$ and $h_a+t_1J_a$ satisfy the commutation relations of $J_a$, $iJ_a$, and the metric is $C_1^{-2}(\Rl\langle\cdot,\cdot\rangle+t_1\Imm\langle\cdot,\cdot\rangle)$. This is \eqref{metric} for $t_1=-\cot2\theta_1$, $C_1^2=\sin^{-2}2\theta_1$, $g_1^2=1/\sin2\theta_1$. The second block is the same with the signs of the metric exchanged. So if \eqref{angles} holds, the frame with these values is a flat vacuum. All its components have one $\SL(2)$ weight, and it is invariant under the rotations $J_a$ of both factors.
+
+Conversely let the theory $(\theta_1,\theta_2)$ have a flat vacuum that is invariant under a maximal compact subgroup of $\SO(3,1)^2$; these subgroups are conjugate. By the frame above the embedding of the subgroup in $\SU(8)$ is that of Theorem~\ref{C}. In the notation of Section~\ref{sector} the theory has $p=0$, because all invariant components have one $\SL(2)$ weight, and $p=0$ is a property of the theory. The proof of Theorem~\ref{C} for $p=0$, which does not use that there is no tachyon, shows that the vacuum is that of case (i), whose gauge algebra is solvable, or is given by Lemma~\ref{two}. In the second case the theory is one with angles that satisfy \eqref{angles}, and $\sin^22\theta_j$ are invariants of the theory.
+
+The masses are the case $\varphi=0$ of \eqref{mass}, proved in Section~\ref{massproof}, with $c_j=4C_j^2$. Since $C_1^2+C_2^2=4$ and $C_j^2\ge1$, the ratio $c_1/c_2$ lies between $\frac13$ and $3$, and both ends occur ($\theta_2=\frac\pi4$, $\theta_1=\frac\pi4$). For the sign,
+\[\Str e^{-t\M^2}=F(c_1t)F(c_2t),\qquad F(s)=5-8e^{-3s/4}+3e^{-2s},\]
+because $\La(\mathbf2\otimes\C^2)$ has five singlets, one triplet and, with odd degree, four doublets. $F(0)=0$ and $F'>0$, so $V_1<0$ by Lemma~\ref{int} below. The massless vectors are the six of $\so(3)\oplus\so(3)$: on $\La^2$ the kernel of $\M^2$ consists of the singlets of $K$ and $K'$, a triplet of $L$ and one of $R$.\end{proof}
+
+The theories with $\{\theta_1,\theta_2\}=\{\frac\pi8,\frac{3\pi}8\}$ and with $\theta_1=\theta_2=\frac\pi8$ both have $c_1=c_2$. By our reading of the contraction in \cite{CDIZ} their theory is the first one.
+
+\section{The symmetric sector}\label{sector}
+\subsection{Invariant tensors}
+The centralizer of $H$ in $E_{7(7)}$ is $\mathrm{GL}(3,\R)=\SL(3,\R)\times\R_t$ up to finite groups, so there are six $H$ invariant scalars, and a point is critical as soon as these six derivatives of $V$ vanish. For a $3\times3$ matrix $X$ put $X_s=\frac12(X+X^T)$, $x_k=\eps_{ijk}X_{ij}/\sqrt2$, and the same for $Y$.
+\begin{lemma}[{\cite[Lemma 3]{dS}}]\label{sec} The $H$ invariant tensors in the $\mathbf{912}$ are $(X,a,b,c,d,Y)$ with traceless $3\times3$ matrices $X,Y$ and $a,b,c,d\in\R^3$. An element $(g,t)$ of $\SL(3,\R)\times\R_t$ acts by
+\[X\to e^{-3t}gXg^{-1},\ a\to e^{-t}ga,\ b\to e^{-t}g^{-T}b,\ c\to e^tgc,\ d\to e^tg^{-T}d,\ Y\to e^{3t}gYg^{-1}.\]
+The potential at the origin is, up to a positive factor,
+\begin{equation}\label{Vsec}V=\tfrac14(|X_s|^2+|Y_s|^2)-\tfrac18(|a|^2+|b|^2+|c|^2+|d|^2)+\tfrac34(a\!\cdot\!b+c\!\cdot\!d)+\tfrac{\sqrt6}4\bigl(x\!\cdot\!(d-c)+y\!\cdot\!(a-b)\bigr).\end{equation}
+The quadratic constraint is equivalent to: $X$ and $Y$ are proportional, $a\times c=b\times d=0$, $Xa=Xc=Ya=Yc=0$, $X^Tb=X^Td=Y^Tb=Y^Td=0$, $ad^T=cb^T$, and $XY=\frac13(ad^T-(a\cdot d)\mathbf1)$.\end{lemma}
+The proof is in \cite[Section 6]{dS}; a program of its own checks the lemma exactly (Section~\ref{prog}). The maps $(X,a,b,c,d,Y)\mapsto(X^T,b,a,d,c,Y^T)$ and $\mapsto(-Y,c,d,a,b,-X)$ are symmetries of $V$ and of the constraint. We write
+\begin{gather*}X=\xi Z,\quad Y=\eta Z,\quad(\xi,\eta)=(\sin\gamma,-\cos\gamma),\\(a,c)=(\cos\alpha,\sin\alpha)\,e,\quad(b,d)=(\cos\alpha,\sin\alpha)\,f,\quad p=e\cdot f,\end{gather*}
+with $Z=0$ if $X=Y=0$. That $p$ is zero or not is the same at all $H$ invariant points of one theory, because $a\cdot b$ and $c\cdot d$ are only rescaled. The group $\SL(2)$ acting on the first and the third axis is the factor $\SL(2)$ of a subgroup $\SL(2)\times\SO(6,6)$ that contains $H$, and $H$ has eight invariant three-forms $f_{+MNP}$, four for each block of Lemma~\ref{two}. They are the invariant tensors of weight one under $\mathrm{diag}(s,1,s^{-1})$, that is
+\begin{equation}\label{weight}Z=z_1E_{12}+z_2E_{23},\qquad e\parallel e_1,\qquad f\parallel e_3 .\end{equation}
+
+\subsection{The case \texorpdfstring{$p\ne0$}{p not 0}}
+\begin{proof}[Proof of Theorem~\ref{C}, $p\neq0$] Here $Ze=0$ and $Z$ maps into $f^\perp$. In a suitable orthonormal basis
+\[e=(w,\sqrt q),\quad f=(0,p/\sqrt q),\quad Z=\begin{pmatrix}Z_0&-Z_0w/\sqrt q\\0&0\end{pmatrix},\quad Z_0=\begin{pmatrix}s&\zeta\\-\zeta&-s\end{pmatrix},\]
+with $q>0$ and $w\in\R^2$, and with $D=\cos(\alpha-\gamma)$
+\begin{gather*}V=\tfrac14\Bigl[2s^2+\tfrac{|Z_0w|^2}{2q}\Bigr]-\tfrac18\Bigl[q+|w|^2+\tfrac{p^2}q-6p\Bigr]+\tfrac{\sqrt3}4\tfrac D{\sqrt q}\bigl[2\zeta(p-q)-2sw_1w_2-\zeta|w|^2\bigr],\\
+\xi\eta(\zeta^2-s^2)=\tfrac p3\cos\alpha\sin\alpha .\end{gather*}
+Elements of $\SL(3)$ change $w$ and $q$ arbitrarily and leave $s,\zeta,p$ fixed.
+
+\emph{$w\ne0$.} On the surface $w=\ell w_0$ with coordinates $(\ell,q)$ one has $V=V_0(q)+\ell^2|w_0|^2L(q)$ with $L=Q_1/q-\frac18-Q_2/\sqrt q$ and $Q_1\ge0$. At a critical point $L=0$. If $L'=0$ there, then $Q_2/\sqrt q=2Q_1/q$ and $L<0$, a contradiction. So the matrix of second derivatives on the surface has the determinant $-(2|w_0|^2L')^2<0$, and there is a tachyon.
+
+\emph{$w=0$, $p>0$.} With $q=pe^{2\tau}$, $V=\frac12s^2+\frac p2-\frac p2\sinh^2\tau-\sqrt{3p}\,D\zeta\sinh\tau$, and where $V'=0$, $V''=-p\cosh^2\tau<0$.
+
+\emph{$w=0$, $p<0$.} With $q=|p|e^{2\tau}$, $V=\frac12s^2-\frac{|p|}2(1+\cosh^2\tau)-\sqrt{3|p|}\,D\zeta\cosh\tau$, and where $V'=0$ and $\tau\neq0$, $V''=-|p|\sinh^2\tau<0$. Let $\tau=0$, scale $\Theta$ so that $p=-3$, and write $S,T$ for $s,\zeta$ after this scaling. Then $V=\frac12S^2-3T\cos(\alpha-\gamma)-3$, and the derivatives along the boosts of the first two axes and along $t$, and the last constraint, give
+\[S\bigl(T-3\cos(\alpha-\gamma)\bigr)=0,\quad S^2\cos2\gamma-2T\cos(\alpha+\gamma)+2\cos2\alpha=0,\quad(T^2-S^2)\sin2\gamma=\sin2\alpha .\]
+If $S\ne0$, then $V=0$ gives $S^2=2T^2+6$, the second equation becomes $\cos2\alpha=(S^2-3)\cos2\gamma$, and $1=(S^2-3)^2\cos^22\gamma+(S^2-T^2)^2\sin^22\gamma\ge9$, a contradiction. If $S=0$, then $P_1=T\cos\alpha\cos\gamma$ and $P_2=T\sin\alpha\sin\gamma$ satisfy $P_1-P_2=\cos2\alpha$ and $P_1P_2=\cos^2\alpha\sin^2\alpha$, so $(P_1,P_2)$ is $(\cos^2\alpha,\sin^2\alpha)$ with $V=-6$, or $(-\sin^2\alpha,-\cos^2\alpha)$ with $V=0$. In the second case $\cos\alpha\sin\alpha\ne0$. By the dictionary in \cite[Section 6]{dS} this is the gauging in the $\SL(8)$ frame with
+\[\theta=-\cos\alpha\,\mathrm{diag}(1^6,-k,-k),\qquad\xi=\sin\alpha\,\mathrm{diag}(1^6,-1/k,-1/k),\qquad k=\tan^2\alpha .\]
+A diagonal element of $\SL(8)$ and a common factor bring it to $\theta=\mathrm{diag}(1^6,-1,-1)$, $\xi=\pm\theta^{-1}$ for every $\alpha$. So this is one theory, $\SO(6,2)$ with $c=1$, and $k$ is a modulus: case (ii). These vacua have no tachyon \cite{DI,CDIZ}.\end{proof}
+
+\subsection{The case \texorpdfstring{$p=0$}{p = 0}}
+\begin{proof}[Proof of Theorem~\ref{C}, $p=0$] No assumption on tachyons is used here. We have to show that the vacuum is that of case (i) or has the form \eqref{weight}. In the second case $\Theta$ is an $H$ invariant $f_{+MNP}$, and Lemma~\ref{two} and the proof of Theorem~\ref{G} show that it is one of the vacua (iii).
+
+\emph{$e=f=0$.} Along $\R_t$ $V=\frac14(\xi^2e^{-6t}+\eta^2e^{6t})|Z_s|^2$, so $Z_s=0$ and $Z$ is antisymmetric, not zero. The last constraint is $\xi\eta Z^2=0$, so $\xi\eta=0$. This is $\theta=\mathrm{diag}(0^6,1,1)$ or $\xi=\mathrm{diag}(0^6,1,1)$ in the $\SL(8)$ frame, the Cremmer--Scherk--Schwarz gauging with four equal masses \cite{CSS}; an element of $\SU(8)$ exchanges the two.
+
+\emph{$f=0$, $e\ne0$, $Z$ not nilpotent} (the case $e=0$, $f\ne0$ is the same by symmetry). Then $\xi\eta Z^2=0$ gives $\xi\eta=0$, and by symmetry $Y=0$. Let $e\parallel e_1$; the first column of $X$ is zero. Let $r$ be its first row, $m=\frac18|r|^2$, $\kappa=-\frac{\sqrt6}4x\cdot c$. The derivatives along $\mathrm{diag}(\rho^2,\rho^{-1},\rho^{-1})$ and along $t$ are $6m-\frac12(|a|^2+|c|^2)+2\kappa=0$ and $-\frac32|X_s|^2+\frac14(|a|^2-|c|^2)-2\kappa=0$. Since $|X_s|^2\ge4m$, their sum gives $-\frac14|a|^2-\frac34|c|^2\ge0$, so $e=0$, a contradiction.
+
+\emph{The rest.} If $e,f\ne0$, then $Ze=0$, $Z^Tf=0$, $\tr Z=0$ and $e\perp f$. If $f=0$, $Z$ is nilpotent with $Ze=0$. In both cases there is an orthonormal basis with $e\parallel e_1$, $f\parallel e_3$ and $Z$ strictly upper triangular. For $g=\mathrm{diag}(z,1,1/z)$ one has $V=z^2v_2+z^4v_4$ with $v_4=\frac18Z_{13}^2$, so at a critical point $V=-v_4$, and $V=0$ gives $Z_{13}=0$. This is \eqref{weight}, and $\Theta\neq0$ is an $H$ invariant $f_{+MNP}$.\end{proof}
+
+The same result can be derived from \eqref{Vsec} alone. This leads to an elimination in three unknowns, which a program does as an independent check (Section~\ref{prog}).
+
+\section{The moduli}\label{moduli}
+\subsection{The potential on the nine moduli}
+We use the frame of Lemma~\ref{two} with \eqref{norm} and write $E_a=e^1_a$, $g_a=h^1_a$, $g'_a=e^2_a$, $E'_a=h^2_a$. So $E,g'$ are positive, $g,E'$ negative, and up to $\eps_{abc}$
+\begin{equation}\label{comp}f_{EEE}=C_1,\ f_{Egg}=-C_1,\ f_{ggg}=2t_1,\qquad f_{E'E'E'}=C_2,\ f_{E'g'g'}=-C_2,\ f_{g'g'g'}=2t_2 .\end{equation}
+$E$ and $E'$ span the compact subalgebras. The matrix $x$ is the boost that mixes $E$ and $E'$: for diagonal $x$ the frame becomes
+\[\tilde E_a=\cosh x_a\,E_a-\sinh x_a\,E'_a,\qquad\tilde E'_a=\cosh x_a\,E'_a-\sinh x_a\,E_a ,\]
+with $g,g'$ unchanged. A rotation of $E$ and $g$ by $R_1$ and of $E'$ and $g'$ by $R_2$ leaves $f$ invariant and maps $x$ to $R_1xR_2^{-1}$, so every $x$ can be made diagonal.
+
+\begin{proof}[Proof of Theorem~\ref{T}(a)] Let $\ch_a=\cosh x_a$, $\sh_a=\sinh x_a$, and let $a,b,c$ be a cyclic permutation of $1,2,3$. The components of $f$ in the new frame with at most one positive direction are, up to sign and permutations,
+\begin{align*}&f_{\tilde E_a\tilde E'_b\tilde E'_c}=C_1\ch_a\sh_b\sh_c-C_2\sh_a\ch_b\ch_c,&&f_{\tilde E_ag_bg_c}=-C_1\ch_a,\\
+&f_{\tilde E'_1\tilde E'_2\tilde E'_3}=C_2\ch_1\ch_2\ch_3-C_1\sh_1\sh_2\sh_3,&&f_{\tilde E'_ag_bg_c}=C_1\sh_a,\qquad f_{g_1g_2g_3}=2t_1 .\end{align*}
+Hence, with $u_a=\sh_a^2$ and the elementary symmetric functions $e_2,e_3$ of the $u_a$, \eqref{pot} gives
+\begin{align*}\frac V{6e^\sigma}&=\sum_a(C_1\ch_a\sh_b\sh_c-C_2\sh_a\ch_b\ch_c)^2-(C_2\ch_1\ch_2\ch_3-C_1\sh_1\sh_2\sh_3)^2+3C_1^2-4t_1^2\\
+&=(C_1^2+C_2^2)(e_2+2e_3)-4C_1C_2\prod_a\sh_a\ch_a+(3C_1^2-C_2^2-4t_1^2).\end{align*}
+The last bracket is zero by \eqref{tC}. Since $e_2+2e_3=\frac14(X_1X_2X_3-X_1-X_2-X_3+2)$ and $\prod\sh_a\ch_a=\frac18S_1S_2S_3$, this is \eqref{closed} with $c_j=4C_j^2$; we choose the signs of the frame such that $C_1C_2>0$. The terms of second order cancel, and $S_1S_2S_3=8x_1x_2x_3+O(|x|^5)$. So $V<0$ at points arbitrarily near to $x=0$.
+
+Let $x$ be critical with $V=0$. The derivative along $x_1$, multiplied by $S_1$, and $V=0$ give
+\[(X_1^2-1)(X_2X_3-1)=X_1(X_1X_2X_3-X_1-X_2-X_3+2),\quad\text{that is}\quad X_1X_2+X_1X_3-X_2X_3=2X_1-1 .\]
+The sum of this equation and the one for $x_2$ is $(X_1-1)(X_2-1)=0$. In the same way for the other pairs, so at most one $x_a$ is not zero.
+
+Conversely let $x=\mathrm{diag}(\varphi,0,0)$. Then $V=0$ by \eqref{closed}. The non-zero components of $f$ with both positive and negative directions are, up to permutations,
+\[\tilde E_1g_2g_3,\ \tilde E_1E'_2E'_3,\ E_2g_3g_1,\ E_3g_1g_2;\qquad E_2E_3\tilde E'_1,\ g'_2g'_3\tilde E'_1,\ g'_3g'_1E'_2,\ g'_1g'_2E'_3 .\]
+No pair of one positive and one negative direction occurs both in a component of the first and in one of the second list. So the sums in \eqref{crit} vanish, and the point is a flat vacuum. A matrix of rank one is brought to this form by the symmetry.\end{proof}
+
+In \cite[p.~25]{CDIZ} an expectation value of the nine scalars is rotated to one component. This is possible exactly for the matrices of rank at most one, and by (a) only these are flat vacua.
+
+\subsection{The masses}\label{massproof}
+By \cite[Theorem 3]{QV} the operator $\M^2$ at a flat vacuum is on all of $\La$ the sum of a one-body and a two-body operator, without constant term. The right side of \eqref{mass} has the same property. So \eqref{mass} holds on $\La$ if it holds on $\La^1$, the gravitini, and on $\La^2$, the vectors. We also use a consequence of the formula there. Let $h$ be the squared mass matrix of the gravitini and $\tau=\tr h$. Contracting one index in $\M^2=\frac{n+1}2[h]-\frac12[W]$ for $n=2$, with $\sum_j[h]_{ij}{}^{kj}=6h_i{}^k+\tau\delta_i^k$ and $\sum_j[W]_{ij}{}^{kj}=10h_i{}^k+\tau\delta_i^k$, gives on $\La^2$
+\begin{equation}\label{contr}\sum_j\langle ij|\M^2|kj\rangle=4h_i{}^k+\tau\,\delta_i^k .\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{T}(b)] Let $\ch=\cosh\varphi$, $\sh=\sinh\varphi$. We write gamma matrices with the letters of the directions; $E,g'$ are hermitian with square $1$, and $g,E'$ antihermitian with square $-1$. Let $L,K,K',R$ be the spins of $E,g,g',E'$, so that
+\[E_2E_3=2iL_1,\quad g_2g_3=-2iK_1,\quad g'_2g'_3=2iK'_1,\quad E'_2E'_3=-2iR_1\quad\text{and cyclic}.\]
+The four commute with each other. The gravitini are the spinors $\mathbf4_+\oplus\mathbf4_-$ of the rotations of the positive and of the negative directions, so $\C^8$ is $(\mathbf2,\mathbf2)$ under $K'\times L$ plus $(\mathbf2,\mathbf2)$ under $K\times R$.
+
+\emph{Gravitini.} Their mass matrices on $\mathbf4_\pm$ are $F_+=\frac16f_{ABC}\Gamma^{ABC}$ and $F_-=\frac16f_{ijk}\Gamma^{ijk}$ with the same factor, which we take as the unit of mass. With $E_a=\sigma_a\otimes1\otimes\tau_1$ and $g'_a=1\otimes\sigma_a\otimes\tau_2$ the components $\tilde E_1E_2E_3$, $\tilde E_1g'_2g'_3$, $g'_1g'_2g'_3$ give
+\[F_+=i\bigl[(\ch C_1+4\sh C_2L_1K'_1)\,\tau_1+2t_2\,\tau_2\bigr].\]
+The coefficients commute, $\tau_1$ and $\tau_2$ anticommute, and $C_1^2+4t_2^2=3C_2^2$, so
+\[h=F_+^\dagger F_+=3C_2^2+\sh^2(C_1^2+C_2^2)+8\,\sh\ch\,C_1C_2L_1K'_1 .\]
+This is \eqref{mass} for $K=R=0$, $L=K'=\frac12$. On $\mathbf4_-$ the same calculation with the components $\tilde E'_1E'_2E'_3$, $\tilde E'_1g_2g_3$, $g_1g_2g_3$ gives \eqref{mass} with the roles of $1$ and $2$ exchanged and with the same sign in front of $K_1R_1$.
+
+\emph{The $12$ vectors of $(\mathbf2,\mathbf{12})$.} The squared mass matrix is a universal constant times $S_{MN}=\sum_{A,i}f_{MAi}f_{NAi}$, the non-compact part of the generators. The part of $S$ between a positive and a negative direction vanishes by \eqref{crit}, and the rest is diagonal. From \eqref{comp} we get for $\tilde E_1,E_2,E_3$ the values $0,\sh^2C_1^2,\sh^2C_1^2$; for $g'_1,g'_2,g'_3$ the values $2C_2^2,(2+\sh^2)C_2^2,(2+\sh^2)C_2^2$; for $\tilde E'_1,E'_2,E'_3$ and $g_1,g_2,g_3$ the same with $1$ and $2$ exchanged. $E$ is the triplet of $L$, $g'$ of $K'$, $E'$ of $R$ and $g$ of $K$, so $4S=c_1C_2(K)+c_2C_2(K')+\sh^2(c_1T_1^2+c_2T_2^2)$, which is \eqref{mass}, because $T_1T_2=0$ on these states.
+
+\emph{The $16$ vectors of the $\mathbf{32}$.} Their generators are $F\psi$ with $F=\frac16f_{MNP}\Gamma^{MNP}$ in the $\mathbf{32}'$ of one $\SL(2)$ weight. The projection to the non-compact part has the same norm for all of them. So the squared mass matrix on the $32$ electric and magnetic vectors is a constant times $F^\dagger F$, and on the $16$ physical ones it is a constant times the average of $F^\dagger F$ and $\Omega^{-1}F^\dagger F\,\Omega$, where $\Omega$, the product of the six positive gamma matrices, is the complex structure. Let $U$ be the terms of $F$ with three or one positive direction and $W$ those with two or none. $U$ anticommutes with $\Omega$ and $W$ commutes with it. So the average is $U^\dagger U+W^\dagger W$. Let $\epsilon_E=E_1E_2E_3$ and $\epsilon_{g'}=g'_1g'_2g'_3$. They commute with all four spins and anticommute with each other, and $E_a=-2iL_a\epsilon_E$. This gives
+\[U=\epsilon_Eu+2t_2\epsilon_{g'},\qquad u=2C_1\bigl(P+(\ch-1)T_1^2\bigr)+4\,\sh\,C_2L_1T_2,\qquad P=\tfrac12+2L\!\cdot\!K .\]
+$P$ exchanges the two spins $L$ and $K$. So $P^2=1$, $PT_1=T_1$, $PL_1+L_1P=T_1$; moreover $T_1^2L_1+L_1T_1^2=T_1$, $T_1^4=T_1^2$, $L_1^2=\frac14$. Hence
+\[U^\dagger U=u^2+4t_2^2=4C_1^2(1+\sh^2T_1^2)+4\,\sh^2C_2^2T_2^2+8\,\sh\ch\,C_1C_2T_1T_2+4t_2^2 .\]
+In the same way $W^\dagger W=w^2+4t_1^2$ with $w=2C_2(P'+(\ch-1)T_2^2)+4\,\sh\,C_1R_1T_1$, $P'=\frac12+2R\cdot K'$, and $w^2$ is $u^2$ with $1$ and $2$ exchanged, with the same sign of $T_1T_2$. With \eqref{norm}
+\[\tfrac12(U^\dagger U+W^\dagger W)=\tfrac34(c_1+c_2)+\sh^2(c_1T_1^2+c_2T_2^2)+2\sqrt{c_1c_2}\,\sh\ch\,T_1T_2,\]
+which is \eqref{mass} on these states, where all four spins are $\frac12$.
+
+\emph{The two constants} do not depend on the theory. Let $r$ be the constant in front of $S$ and $r'$ the one in front of $\frac12(U^\dagger U+W^\dagger W)$. At $\varphi=0$ take the trace of \eqref{contr} over $\mathbf4_-$. The left side is $2\cdot6C_1^2r+16\cdot12r'$, the right side is $48C_1^2+192$. This holds for all $C_1^2$ between $1$ and $3$, so $r=4$ and $r'=1$, as used above.
+
+\emph{Unbroken algebra.} On the $16$ vectors $\M^2>0$ by \eqref{bound} below. On the $12$ it vanishes for $\varphi\ne0$ only on $\tilde E_1$ and $\tilde E'_1$. So there are two massless vectors, and the unbroken algebra consists of the rotations of the axes $2,3$ of the two factors, whose generators are $T_1$ and $T_2$.\end{proof}
+
+\subsection{Tachyons and local minima}
+\begin{proof}[Proof of Theorem~\ref{T}(c)] Completing a square in two ways,
+\begin{align*}\sh^2(c_1T_1^2+c_2T_2^2)+2\sqrt{c_1c_2}\,\sh\ch\,T_1T_2&=(\sqrt{c_1}\,\sh\,T_1+\sqrt{c_2}\,\ch\,T_2)^2-c_2T_2^2\\&=(\sqrt{c_2}\,\sh\,T_2+\sqrt{c_1}\,\ch\,T_1)^2-c_1T_1^2 ,\end{align*}
+so that
+\begin{equation}\label{bound}\M^2\ge c_1C_2(K)+c_2C_2(K')-\min(c_1T_1^2,c_2T_2^2).\end{equation}
+The states are products of two factors. The first has the spins $(K,R)=(0,0)$ twice, $(\frac12,\frac12)$ twice, $(1,0)$, $(0,1)$, and the second the same spins $(K',L)$; $(\frac12,\frac12)$ has odd degree. Further $|T_1|\le K+L$, $|T_2|\le K'+R$. For bosons that are not singlets of $K\times K'$: if $K=K'=1$, then $R=L=0$ and $\M^2\ge2c_1+2c_2-\min(c_1,c_2)$. If only $K=1$, then $T_2=0$ and $\M^2\ge2c_1$; the same for $K'$. If all spins are $\frac12$, $\M^2\ge\frac34(c_1+c_2)-\min(c_1,c_2)$. All these are positive. For singlets of $K$ and $K'$ $T_1=L_1$ and $T_2=R_1$. The scalars among them are two with $L=R=0$, which are massless, and nine with $L=R=1$. For $(T_1,T_2)=(0,0)$ the mass is zero. For $(\pm1,0)$ and $(0,\pm1)$ the squared masses are $c_1\sh^2$ and $c_2\sh^2$; these are the Goldstone bosons of the four vectors $E_2,E_3,E'_2,E'_3$ with these masses. For $(\pm1,\pm1)$ they are
+\[(c_1+c_2)\,\sh^2\pm2\sqrt{c_1c_2}\,\sh\ch,\quad\text{each twice}.\]
+This is (c).\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{T}(d)] The gravitino masses are not zero for any $\varphi$: $h=(\ch C_1\pm\sh C_2)^2+4t_2^2$ on $\mathbf4_+$ vanishes only if $t_2=0$ and $|\tanh\varphi|=C_1/C_2$, but then $C_2=1$ and $C_1=\sqrt3$, so $C_1/C_2>1$. The same on $\mathbf4_-$.
+
+\emph{Local minimum.} Beyond the end the massless physical scalars are three, by the proof of (c): the modulus $\varphi$ and the two of $\SL(2)/\SO(2)$. The other $41$ physical scalars have positive squared mass, and there are $28-2=26$ Goldstone bosons. Let $\mathcal Z$ be the set of the points $g\cdot p(\varphi',\rho)$ with $g$ in the gauge group near $1$ and with $p(\varphi',\rho)$ the vacua with parameters near the given ones, $\rho\in\SL(2)/\SO(2)$. The stabilizer of all these points is the same group with algebra $\mathfrak u(1)^2$. The $26$ Goldstone directions and the three moduli are linearly independent, so near the vacuum $\mathcal Z$ is a submanifold of dimension $29$. $V$ and $dV$ vanish on $\mathcal Z$, the tangent space of $\mathcal Z$ is the kernel of the matrix of second derivatives, and the other $41$ eigenvalues are positive. By Taylor's formula in the normal directions $V\ge0$ near the vacuum, with $V=0$ only on $\mathcal Z$.
+
+\emph{Rank.} Let $\zeta\in\mathfrak{su}(8)$ leave the shifts invariant. It commutes with $h$. By \eqref{mass} $h$ has the eigenvalues $\frac34c_2+\frac14\sh^2(c_1+c_2)\pm\frac12\sqrt{c_1c_2}\,\sh\ch$ on $\mathbf4_+$ and the same with $c_1$ in place of $c_2$ in the first term on $\mathbf4_-$, each twice. Beyond the end $\sqrt{c_1c_2}\,|\sh|\ch>2c_1c_2(c_1+c_2)/(c_1-c_2)^2>\frac34|c_1-c_2|$ for ratios up to $3$, so the four eigenvalues are different. On each eigenspace, which has dimension two, $\zeta$ preserves the symmetric form $A_{ij}$, which is not degenerate, so $\zeta$ is there a multiple of one generator. Hence $\zeta$ is a combination of $L_1,K'_1,K_1,R_1$, a rotation of the axes $2,3$ of $E,g',g,E'$ with four angles. It leaves $f$ invariant. The components $f_{E_2g_3g_1}$ and $f_{E_3g_1g_2}$ are not zero, so the angles for $E$ and $g$ are equal, and in the same way those for $E'$ and $g'$. So $\zeta$ is a combination of $T_1$ and $T_2$.\end{proof}
+
+\begin{remark} (1) At $|\varphi|=\vend$ two more scalars are massless, and points of the line with smaller $|\varphi|$, next to which $V<0$ occurs, lie in every neighbourhood. So this vacuum is not a local minimum. (2) For fermions \eqref{bound} gives $\M^2\ge\frac34c_1-\min(\frac94c_1,\frac14c_2)$ and the same with $1$ and $2$ exchanged, which is not negative for ratios up to $3$. For $c_2>3c_1$ the formula \eqref{mass} would give a fermion with $\M^2<0$ at some $\varphi$. This is a second reason for the end of the family at the ratio $3$. (3) For $|\varphi|\to\infty$ the gravitino masses grow as $\frac14e^{|\varphi|}\,|\sqrt{c_1}\pm\sqrt{c_2}|$, four times each, and all masses, divided by $e^{|\varphi|}$, tend to those of a Cremmer--Scherk--Schwarz vacuum. For $c_1=c_2$ this is the limit with $N=4$ of \cite{CDIZ}.\end{remark}
+
+\section{The one-loop vacuum energy}\label{energy}
+\begin{lemma}[{\cite[Lemma 5]{QV}}]\label{int} If there is no tachyon and $\Str1=\Str\M^2=\Str\M^4=0$, then $V_1=-\frac1{32\pi^2}\int_0^\infty t^{-3}\,\Str e^{-t\M^2}\,dt$, and the integral converges absolutely.\end{lemma}
+The supertraces vanish at all flat vacua, also $\Str\M^6$ \cite{QV}. So if $\Str e^{-t\M^2}$ is nowhere negative and not identically zero, then $V_1<0$. This is how the sign is proved in \cite{QV}, in \cite{ABVM} for flat manifolds, and in Theorems~\ref{G} and~\ref{K}. In \eqref{mass} the quadratic form in $(T_1,T_2)$ has the determinant $-c_1c_2\sinh^2\!\varphi<0$, so it is not a sum of squares, and Theorem~\ref{K} does not apply in this way.
+
+\subsection{Variables and results by hand}
+Let $c_1>c_2$ and $\varphi\ge\vend$; the other cases follow by symmetry. Put $\kappa=\frac12(\sqrt{c_1}+\sqrt{c_2})$, $\sqrt{c_1}=\kappa(1+d)$, $\sqrt{c_2}=\kappa(1-d)$ with $d$ as in \eqref{end}, and $q=e^{-2\varphi}=y\,d^2$. Then $0<d\le2-\sqrt3$ and $0<y\le1$; $y=1$ is the end of the tachyons and $y\to0$ is $\varphi\to\infty$. With $a=1+d$, $b=1-d$, equation \eqref{mass} becomes
+\begin{equation}\label{N}N:=\frac{4e^{-2\varphi}}{\kappa^2}\M^2=(aT_1+bT_2)^2+2q\bigl(2a^2C_2(K)+2b^2C_2(K')-a^2T_1^2-b^2T_2^2\bigr)+q^2(aT_1-bT_2)^2 .\end{equation}
+For the states with $T_1+T_2=0$ and $n=T_1-T_2$ this is
+\begin{equation}\label{nu}N=d^2\nu,\qquad\nu=n^2(1-y)(1-d^2y)+4y\bigl(a^2C_2(K)+b^2C_2(K')\bigr)\ge0 .\end{equation}
+
+\begin{proposition}\label{E} (a) For fixed $t'>0$ and $d\to0$, uniformly in $0<y\le1$, with a standard Gaussian variable $\xi$,
+\begin{equation}\label{limit}\frac{\Str e^{-t'N}}{64\,d^4t'^2}\to\E\bigl[\sin^4(\xi\sqrt{t'/2})\,(\xi^4-4y\xi^2+2y^2)\bigr].\end{equation}
+At $y=1$, $t'=\frac52$ the right side is $\frac38-8e^{-5/2}+\frac{361}8e^{-10}=-0.2796\ldots$
+
+(b) There is $d_0>0$ with $V_1<0$ for all $0<d<d_0$ and all $0<y\le1$. For each $c_1/c_2$ in $(1,3]$ there is $\varphi_0$ with $V_1<0$ for all $\varphi>\varphi_0$.\end{proposition}
+\begin{proof} The supertrace over the first factor of a function of $R_1$, $K_1$ and $C_2(K)$ is determined by
+\[\Phi(\alpha,\beta,\lambda)=\Str e^{i\alpha K_1+i\beta R_1-\lambda C_2(K)}=2+e^{-2\lambda}\chi_1(\alpha)+\chi_1(\beta)-2e^{-3\lambda/4}\chi_{1/2}(\alpha)\chi_{1/2}(\beta)\]
+with $\chi_{1/2}(\alpha)=2\cos\frac\alpha2$, $\chi_1=\chi_{1/2}^2-1$. For $\lambda=0$ it is $(\chi_{1/2}(\alpha)-\chi_{1/2}(\beta))^2$. Put $\alpha-\beta=\delta$. Then $\Phi=O(\delta^2+|\lambda|)$ for each value of $\alpha+\beta$. The second factor has the same function with $K'_1,L_1,C_2(K')$ in place of $K_1,R_1,C_2(K)$.
+
+\emph{(a)} With $e^{-t'(aT_1+bT_2)^2}=\E e^{i\sqrt{2t'}\xi(aT_1+bT_2)}$ the angles for $T_1,T_2$ are $ax,bx$, where $x=\sqrt{2t'}\,\xi$, so $\delta=2dx$. To lowest order both factors are $\Phi=\sin^2\frac x2\,(\delta^2+8t'q)$. The factor $e^{2t'q(T_1^2+T_2^2)}$ acts on functions of the two angles as $\exp(-2t'q(\partial_\alpha^2+\partial_\beta^2))$, to lowest order as $\exp(-4t'q\,\partial_\delta^2)$; this is a heat flow in the wrong direction, and it is what spoils the sign. It maps $(\delta^2+8t'q)^2$ to $\delta^4-32t'q\,\delta^2+128t'^2q^2=64t'^2d^4(\xi^4-4y\xi^2+2y^2)$. The other terms are $O(d^5)$ by the count of weights in (b). For the value use $\sin^4\frac x2=\frac38-\frac12\cos x+\frac18\cos2x$ and $\E[(\xi^4-4y\xi^2+2y^2)\cos k\xi]=e^{-k^2/2}P(k^2)$, $P(z)=z^2-(6-4y)z+3-4y+2y^2$, with $k^2=0,2t',8t'$.
+
+\emph{(b)} Since $\Str\M^4=0$, $64\pi^2V_1=\frac1{16}\kappa^4e^{4\varphi}S$ with $S=\Str N^2\ln N$. Consider first the states with $T_1+T_2=m\ne0$. There $N=m^2+O(d)$, and $N^2\ln N$ is a power series in $d$. Give $T_1-T_2$ the weight $1$ and $C_2(K),C_2(K')$ the weight $2$. In \eqref{N} the coefficient of $d^k$ has weight at most $k$, and so has the coefficient of $d^k$ in $N^2\ln N$. By the estimate for $\Phi$ the supertrace over each factor kills everything of weight less than $2$, at each value of $m$, so the product kills everything of weight less than $4$. Hence these states contribute $O(d^4)$, uniformly in $y$. The states with $m=0$ contribute $d^4(\ln d^2\,\Str_0\nu^2+\Str_0\nu^2\ln\nu)$, where $\Str_0$ is the supertrace over them. The second term is bounded. The constant term $\frac38$ of $\sin^4\frac x2$ in (a) belongs to $m=0$, and comparison gives $\Str_0\nu^2=48(3-4y+2y^2)+O(d)\ge48+O(d)$. So $S<0$ for small $d$.
+
+For fixed $d$ and $q\to0$, $S$ is continuous. At $q=0$ $N=(aT_1+bT_2)^2$ and $\Str e^{-t'N}=16\,\E(\cos\frac{ax}2-\cos\frac{bx}2)^4>0$, so $S<0$ there and for small $q$.\end{proof}
+
+\subsection{All ratios}
+\begin{proof}[Proof of Theorem~\ref{V}] By \eqref{N} it is enough to show, for $0<d\le2-\sqrt3=0.26794\ldots$, that
+\begin{align*}\text{(I)}\quad&S(d,y)=\Str N^2\ln N<0\ \text{ for }0<y\le1;\\\text{(II)}\quad&\Str e^{-t'N}<0\ \text{ for }\tfrac9{10}\le y\le1,\ \text{with }t'=\tfrac52\text{ for }d\le\tfrac3{20}\text{ and }t'=2\text{ for }d\ge\tfrac3{20}.\end{align*}
+Here $\frac9{10}\le y\le1$ is $0\le\varphi-\vend\le\frac12\ln\frac{10}9$. For $t\to\infty$ $\Str e^{-t\M^2}$ tends to the number of massless bosonic states and is positive. No fermion is massless there: the bound in part (2) of the remark at the end of Section~\ref{moduli} is zero only for the ratio $3$, and then it is reached only at $\tanh|\varphi|=1/\sqrt3$, before the end. (I) and (II) are inequalities for explicit functions of two variables. Both programs of Section~\ref{prog} prove both on the whole range. The \emph{first program} covers $0.005\le d\le0.26795$ for (I) by $88\,212$ boxes with a Taylor bound of second order, and $0<d\le0.005$ with integer Taylor polynomials, which show that the sums start with $d^4$; for (II) it does the same with $8528$ boxes and the cut at $d=0.01$. It uses floating point numbers with explicit error bounds and a padding of $10^{-9}$ for rounding, not directed rounding. The \emph{second program} uses integers only, and few large pieces in place of small boxes. In each class of states with $T_1+T_2=m\neq0$ it replaces $\ln N$ by a truncated series with an explicit remainder, it uses \eqref{nu} to split the logarithm of the states with $m=0$, and it reads the sign of the resulting polynomials in $(d,y)$ from their Bernstein coefficients. It covers $0<d\le\frac{268}{1000}$ with $24$ pieces for (I), where it proves $S\le-47\,d^4$, and with $7$ pieces for (II), and it checks exactly that the pieces fill the rectangles. Four controls must stay open and do: with a wrong multiplet the sums do not start with $d^4$; for ratios $c_1/c_2$ between $6.95$ and $9$, and for $1\le y\le\frac{11}{10}$ with a tachyon, a logarithm is not defined; and (II) does not close for $\frac1{10}\le y\le\frac15$.\end{proof}
+
+\emph{One point by hand.} At $c_1=3$, $c_2=1$ and at the end of the tachyons $\sinh^2\varphi=3$, and all squared masses are multiples of $\frac14$. The $256$ states are, as $m^2$ with the number of states as index,
+\begin{align*}\text{bosons: }&0_{11},2_5,3_{30},5_8,6_{21},8_3,9_6,11_2,12_{16},14_2,15_8,17_2,24_2,27_8,32_2,42_2;\\
+\text{fermions: }&\tfrac34{}_{20},\tfrac94{}_{16},\tfrac{17}4{}_{12},\tfrac{27}4{}_{24},\tfrac{33}4{}_{16},\tfrac{41}4{}_8,\tfrac{51}4{}_8,\tfrac{57}4{}_4,\tfrac{75}4{}_8,\tfrac{89}4{}_4,\tfrac{129}4{}_4,\tfrac{147}4{}_4 .\end{align*}
+From this list $\Str\M^{2k}=0$ for $k=0,1,2,3$, $\Str\M^8=146893.5$, $\Str e^{-\M^2/2}=-0.1068\ldots$ and
+\[64\pi^2V_1=\Str\M^4\ln\M^2=60472.928-60495.221=-22.293 .\]
+A correlation between a negative energy and a positive sign of the first supertrace that does not vanish was noted in \cite{DZ,CDIZ}. It holds here, although $\Str e^{-t\M^2}$ changes its sign.
+
+\emph{Numerical.} At all points that we computed $V_1$ decreases along the line from $\vend$ on, at fixed dilaton. So at one loop $\varphi$ is driven away from the tachyons, to infinity.
+
+\section{Two statements about general flat vacua}\label{general}
+In this section the gauging is any one with an action. $A_{ij}$ and $A_i{}^{jkl}$ are the fermion shifts at a flat vacuum, $\bA^i{}_{jkl}$ is the complex conjugate of $A_i{}^{jkl}$, $b_i^\dagger,b_i$ are fermionic creation and annihilation operators on $\La(\C^8)$, $n=\sum b_i^\dagger b_i$, and $[T]$ is the operator on $\La$ given by a tensor $T$, as in \cite{QV}. By \cite[Theorem 3]{QV} $\M^2=\frac{n+1}2[h]-\frac12[W]$, with $h_i{}^j=2A_{ik}A^{jk}$. $J$ is complex conjugation followed by duality, $\La^n\to\La^{8-n}$.
+\begin{theorem}[little group]\label{L} Let $D=\frac16\bA^k{}_{abc}\,b_a^\dagger b_b^\dagger b_c^\dagger b_k$. At every flat vacuum, on all of $\La$,
+\[D^\dagger D-DD^\dagger=\tfrac12(4-n)\,\M^2,\qquad[\M^2,D]=0,\qquad JDJ^{-1}=D^\dagger .\]\end{theorem}
+So on an eigenspace of $\M^2$ with eigenvalue $\lambda>0$ the operators $\sqrt{2/\lambda}\,D$, its adjoint and $\frac12(4-n)$ generate the $\SU(2)$ of a massive particle at rest. $D$ takes a gravitino to its goldstino and a vector to its Goldstone boson. That the massive states fill multiplets of this group is textbook knowledge, and the goldstinos and Goldstone bosons are contractions of the shifts \cite{dWST}; the theorem gives one operator for all states.
+\begin{proof} \emph{First identity.} In the notation of \cite[Section 2]{QV} let $\tau=\tr h$, $B_i{}^l=A_i{}^{abc}\bA^l{}_{abc}=9h_i{}^l$, $C_i{}^k=\bA^m{}_{iab}A_m{}^{kab}=h_i{}^k+\tau\delta_i^k$, $\mathsf a=\tr B=9\tau$, $I_{ijk}{}^{mnp}=\bA^r{}_{ijk}A_r{}^{mnp}$ and $\mathit{II}=9A_{[i}{}^{[np|r|}\bA^{m]}{}_{jk]r}$. Contract in $D^\dagger D$ $r$ of the three annihilation operators of $D^\dagger$ with creation operators of $D$. For $r=3,2,1$ there are $6,18,9$ equal terms, and they give $\frac16[B]$, $-\frac12[W]$, $[\mathit{II}]$. The term $r=0$ is the four-body term of $DD^\dagger$, whose other term is $[I]$. So $D^\dagger D-DD^\dagger=\frac16[B]-\frac12[W]+[\mathit{II}]-[I]$. A contraction of the quadratic constraint says that $\mathit{II}-[I]=\frac14[W]-\frac12[C]+\frac16\mathsf a$ on $\La^3$ \cite[Section 2.2]{QV}. As an identity of three-body tensors it gives on $\La^n$
+\[[\mathit{II}]-[I]=\tfrac{n-2}4[W]-\tfrac{(n-1)(n-2)}4[C]+\tfrac{n(n-1)(n-2)}{36}\,\mathsf a .\]
+With $[C]=[h]+n\tau$ the terms with $\tau$ cancel, and $\frac{(4-n)(n+1)}4[h]-\frac{4-n}4[W]$ remains.
+
+\emph{Third identity.} $J$ is antiunitary and exchanges $b_i$ with $b_i^\dagger$ up to a sign and a power of $(-1)^n$, which cancel in a product of four. Since $A_i{}^{ikl}=0$, the four operators in $D$ anticommute.
+
+\emph{Second identity.} In normal order $[\M^2,D]$ has at most two annihilation operators, because in the commutator of $[W]$ and $D$ the terms with three of them cancel. So it vanishes if it vanishes on $\La^0,\La^1,\La^2$; on $\La^0$ this is clear. On $\La^1$ $D$ maps a gravitino of mass $m$ to its goldstino, on which $\M^2=m^2$. On $\La^2$ let $e_\alpha$ be an orthonormal basis of $\La^4$ with $Je_\alpha=e_\alpha$, and let $Z$ have the columns $D^\dagger e_\alpha/\sqrt2$. Then $Dv=\sqrt2Z^\dagger v$ in this basis. By the proof of \cite[Theorem 3]{QV} $P=Z^\dagger Z$ is real, $\M^2=2ZZ^\dagger$ on $\La^2$, and $\M^2=\mathcal S+2P$ on $\La^4$, where $\mathcal S$ is the mass matrix of the scalars. $\mathcal S$ vanishes on the Goldstone directions, that is on the range of $P$, which is the range of $Z^\dagger$. Hence $\M^2Dv=2\sqrt2\,PZ^\dagger v=\sqrt2\,Z^\dagger(2ZZ^\dagger)v=D\M^2v$.\end{proof}
+
+\begin{theorem}[sum of squares]\label{K} Let $G\subset\U(8)$ be a connected Lie subgroup whose representation on $\C^8$ is isomorphic to its complex conjugate, for example a subgroup of $\SO(8)$ or $\USp(8)$. Suppose that on $\La^1$ and $\La^2$
+\begin{equation}\label{SQ}\M^2=\sum_a[X_a]^2,\qquad X_a=X_a^\dagger,\quad iX_a\in\mathrm{Lie}(G).\end{equation}
+Then there is no tachyon, $\Str e^{-t\M^2}\ge0$ for all $t>0$, and $V_1\le0$. Let $K_0$ be the closure of the group generated by all $e^{isX_a}$. If zero is a weight of $\C^8$ under a maximal torus of $K_0$, then $V_1=0$; otherwise $V_1<0$.\end{theorem}
+\begin{proof} Both sides of \eqref{SQ} are at most two-body operators without constant, so \eqref{SQ} holds on $\La$, and $\M^2\ge0$. For real $s$ $e^{is[X_a]}$ is the action of $e^{isX_a}\in G$ on $\La$, and $e^{-s[X_a]^2}=\E\,e^{i\sqrt{2s}\,\xi[X_a]}$. The $X_a$ need not commute: by the product formula $e^{-t\M^2}=\lim_m\bigl(\prod_ae^{-\frac tm[X_a]^2}\bigr)^m$ is a limit of averages of the action of elements $u$ of $K_0\subset\bar G$. For $u\in\U(8)$ $\sum_n(-1)^n\tr\La^nu=\det(1-u)$. For $u\in\bar G$ the eigenvalues are closed under complex conjugation; a pair $\lambda,\bar\lambda$ contributes $|1-\lambda|^2$, the eigenvalues $-1$ and $1$ contribute $2$ and $0$. So $\Str e^{-t\M^2}\ge0$. As $\Str\M^{2k}=0$ for $k\le2$, Lemma~\ref{int} gives $V_1\le0$, with equality only if $\Str e^{-t\M^2}=0$ for all $t$. For $t\to\infty$ $e^{-t\M^2}$ tends to the projection on the invariants of $K_0$ in $\La$, whose supertrace is $\int_{K_0}\det(1-u)\,du$. This is positive unless $\det(1-u)$ vanishes identically on $K_0$; if it does, $\Str e^{-t\M^2}=0$. $K_0$ is compact and connected, so every $u$ is conjugate to an element of a maximal torus, and $\det(1-u)$ vanishes on the torus if and only if some weight is zero.\end{proof}
+Theorem~\ref{K} covers the vacua of Theorem~\ref{G}, with $G=K\times K'$, and all Cremmer--Scherk--Schwarz vacua, with a torus $G$; zero is a weight if one of the four masses vanishes, and then supersymmetry is left. For a torus of rank four $\M^2$ is a sum of such squares if and only if the Gram matrix of the charges is positive semidefinite. So the theorem does not apply to the second type of vacua in \cite[Theorem 1]{QV}, where the sign holds by another proof: the hypothesis is sufficient and not necessary. We do not know a flat vacuum with all supersymmetry broken that satisfies \eqref{SQ} and has zero as a weight.
+
+\section{Programs}\label{prog}
+The programs are in the folder \texttt{programs} of the repository\\ \url{https://github.com/arhancanli/quantavane-n8-flat-vacua}.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \texttt{energy\_boxes.py}, \texttt{energy\_integers.py}: the two programs for Theorem~\ref{V}. The proof depends on one of them. They were written separately and use different methods; both start from formula \eqref{mass}.
+\item \texttt{sector.py}: Lemma~\ref{sec}, in exact integers, from the $56\times56$ matrices of $E_{7(7)}$. Theorem~\ref{C} depends on this lemma, which is proved in \cite{dS}.
+\item \texttt{line.py}: $V=0$ and all $70$ first derivatives of $V$ on the line $x=\mathrm{diag}(\varphi,0,0)$ for every member of the family, in exact integers in the $\mathbf{56}$. \texttt{frame.py}: \eqref{closed}, the $12$ vectors and the identity for $U^\dagger U+W^\dagger W$ in Section~\ref{massproof}, as polynomial identities. \texttt{elimination.py}: the case $p=0$ of Theorem~\ref{C} from \eqref{Vsec} alone. \texttt{table.py}: the list of masses at $c_1=3$, $c_2=1$, the numbers after it, and the comparison of \eqref{mass} at $c_1=c_2$ with (5.14), (5.15) of \cite{CDIZ}. These four are checks; the proofs do not depend on them.
+\end{itemize}
+
+\section*{Use of artificial intelligence, and status}
+Artificial intelligence was used for assistance in this work: in the proofs, the programs, the search in the literature, the internal checks and the text. The author takes responsibility for the content. This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{AMNR} G.~Aldazabal, D.~Marqu\'es, C.~N\'u\~nez, J.~A.~Rosabal, On type IIB moduli stabilization and $N=4,8$ supergravities, Nucl.\ Phys.\ B 849 (2011) 80--111, arXiv:1101.5954.
+\bibitem{ABVM} M.~Aparici, I.~Basile, B.~Valeixo Bento, M.~Montero, Scale-separated AdS vacua on Riemann-flat manifolds, arXiv:2610.27058.
+\bibitem{BGR} A.~Borghese, A.~Guarino, D.~Roest, Triality, periodicity and stability of $SO(8)$ gauged supergravity, JHEP 05 (2013) 107, arXiv:1302.6057.
+\bibitem{QV} A.~Canli, The sign of the one-loop vacuum energy in gauged maximal supergravity, and a family of flat vacua, version 3.1.1 (2026), \url{https://github.com/arhancanli/quantavane-n8-vacuum-energy}.
+\bibitem{dS} A.~Canli, De Sitter vacua of four-dimensional maximal supergravity with $SO(3)\times SO(3)$ symmetry are unstable, version 1.0 (2026), \url{https://github.com/arhancanli/quantavane-four-dimensional-supergravity-de-sitter}.
+\bibitem{CGM} B.~de~Carlos, A.~Guarino, J.~M.~Moreno, Complete classification of Minkowski vacua in generalised flux models, JHEP 02 (2010) 076, arXiv:0911.2876.
+\bibitem{CDIZ} F.~Catino, G.~Dall'Agata, G.~Inverso, F.~Zwirner, On the moduli space of spontaneously broken $N=8$ supergravity, JHEP 09 (2013) 040, arXiv:1307.4389.
+\bibitem{CSS} E.~Cremmer, J.~Scherk, J.~H.~Schwarz, Spontaneously broken $N=8$ supergravity, Phys.\ Lett.\ B 84 (1979) 83--86.
+\bibitem{DI} G.~Dall'Agata, G.~Inverso, On the vacua of $N=8$ gauged supergravity in 4 dimensions, Nucl.\ Phys.\ B 859 (2012) 70--95, arXiv:1112.3345.
+\bibitem{DI2} G.~Dall'Agata, G.~Inverso, de Sitter vacua in $N=8$ supergravity and slow-roll conditions, Phys.\ Lett.\ B 718 (2013) 1132--1136, arXiv:1211.3414.
+\bibitem{DIM} G.~Dall'Agata, G.~Inverso, A.~Marrani, Symplectic deformations of gauged maximal supergravity, JHEP 07 (2014) 133, arXiv:1405.2437.
+\bibitem{DZ} G.~Dall'Agata, F.~Zwirner, Quantum corrections to broken $N=8$ supergravity, JHEP 09 (2012) 078, arXiv:1205.4711.
+\bibitem{DZ2} G.~Dall'Agata, F.~Zwirner, Supersymmetry-breaking compactifications on Riemann-flat manifolds, JHEP 12 (2025) 131, arXiv:2507.02339.
+\bibitem{DKPZ} J.-P.~Derendinger, C.~Kounnas, P.~M.~Petropoulos, F.~Zwirner, Superpotentials in IIA compactifications with general fluxes, Nucl.\ Phys.\ B 715 (2005) 211--233, arXiv:hep-th/0411276.
+\bibitem{DFM} G.~Dibitetto, J.~J.~Fern\'andez-Melgarejo, D.~Marqu\'es, All gaugings and stable de Sitter in $D=7$ half-maximal supergravity, JHEP 11 (2015) 037, arXiv:1506.01294.
+\bibitem{DFMR} G.~Dibitetto, J.~J.~Fern\'andez-Melgarejo, D.~Marqu\'es, D.~Roest, Duality orbits of non-geometric fluxes, Fortsch.\ Phys.\ 60 (2012) 1123--1149, arXiv:1203.6562.
+\bibitem{DGR} G.~Dibitetto, A.~Guarino, D.~Roest, How to halve maximal supergravity, JHEP 06 (2011) 030, arXiv:1104.3587.
+\bibitem{IT} G.~Inverso, M.~Trigiante, New (maximal) gauged supergravities, arXiv:2503.08616.
+\bibitem{KN} H.~Kodama, M.~Nozawa, Classification and stability of vacua in maximal gauged supergravity, JHEP 01 (2013) 045, arXiv:1210.4238.
+\bibitem{MS} E.~Malek, H.~Samtleben, Ten-dimensional origin of Minkowski vacua in $N=8$ supergravity, Phys.\ Lett.\ B 776 (2018) 64--71, arXiv:1710.02163.
+\bibitem{Mic} C.~A.~Micchelli, Interpolation of scattered data: distance matrices and conditionally positive definite functions, Constr.\ Approx.\ 2 (1986) 11--22.
+\bibitem{RWPT} M.~de~Roo, D.~B.~Westra, S.~Panda, M.~Trigiante, Potential and mass-matrix in gauged $N=4$ supergravity, JHEP 11 (2003) 022, arXiv:hep-th/0310187.
+\bibitem{SW} J.~Sch\"on, M.~Weidner, Gauged $N=4$ supergravities, JHEP 05 (2006) 034, arXiv:hep-th/0602024.
+\bibitem{Tr} T.~Trott, Supersymmetry, supergravity and the consistency of on-shell massive superamplitudes, arXiv:2608.04080.
+\bibitem{dWST} B.~de~Wit, H.~Samtleben, M.~Trigiante, The maximal $D=4$ supergravities, JHEP 06 (2007) 049, arXiv:0705.2101.
+\bibitem{Zrev} F.~Zwirner, No-scale supergravity, arXiv:2504.06190.
+\bibitem{Zw} F.~Zwirner, Supergravity breaking on Bieberbach manifolds, PoS CORFU2025 (2026) 286.
+\end{thebibliography}
+\end{document}

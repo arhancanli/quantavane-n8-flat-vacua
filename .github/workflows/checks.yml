@@ -1,0 +1,37 @@
+name: Checks
+on:
+  push:
+    paths: ['programs/**', '.github/workflows/checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+# run_and_check.sh requires exactly one RESULT line in the whole output of a program, the line "RESULT ALL CHECKS PASSED",
+# and stops if the program ends with an error or if the word FAILED occurs.
+jobs:
+  programs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+        working-directory: programs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install numpy sympy
+      - name: List of masses and numbers at one point
+        run: ./run_and_check.sh python3 table.py
+      - name: Signs of two functions, boxes
+        run: ./run_and_check.sh python3 energy_boxes.py
+      - name: Signs of two functions, integers
+        run: ./run_and_check.sh python3 energy_integers.py
+      - name: Invariant tensors, potential and constraint, exact
+        run: ./run_and_check.sh python3 sector.py
+      - name: Potential and first derivatives on a line, exact
+        run: ./run_and_check.sh python3 line.py
+      - name: Polynomial identities in the frame
+        run: ./run_and_check.sh python3 frame.py
+      - name: Elimination
+        run: ./run_and_check.sh python3 elimination.py
